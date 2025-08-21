@@ -16,7 +16,7 @@ def start_game():
     secret_number = random.randint(1, max_num)
     show_message(f"🎯 Game started! Guess a number between 1 and {max_num}.", "#FFD700")
     guess_entry.delete(0, tk.END)
-    guess_entry.focus()  # focus input
+    guess_entry.focus()  
 
 def check_guess():
     global attempts
